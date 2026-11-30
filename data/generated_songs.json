@@ -1,7 +1,991 @@
 {
- "updated": "2026-11-29T16:15:52Z",
- "total": 27,
+ "updated": "2026-11-30T20:14:23Z",
+ "total": 30,
  "songs": [
+  {
+   "id": "20261130-3",
+   "date": "2026-11-30",
+   "title": {
+    "es": "Latido dorado",
+    "en": "Midnight Horizon"
+   },
+   "genre": "pop",
+   "genre_name": {
+    "es": "Pop",
+    "en": "Pop"
+   },
+   "sound": "pad",
+   "bpm": 108,
+   "key": "F",
+   "mode": "minor",
+   "tonic": 53,
+   "bars": 8,
+   "progression": [
+    "i",
+    "VI",
+    "III",
+    "VII"
+   ],
+   "chords": [
+    [
+     41,
+     44,
+     48
+    ],
+    [
+     49,
+     53,
+     56
+    ],
+    [
+     44,
+     48,
+     51
+    ],
+    [
+     51,
+     55,
+     58
+    ]
+   ],
+   "drums": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0
+    ]
+   },
+   "melody": [
+    {
+     "s": 0,
+     "l": 4,
+     "n": 53
+    },
+    {
+     "s": 4,
+     "l": 2,
+     "n": 53
+    },
+    {
+     "s": 6,
+     "l": 2,
+     "n": 51
+    },
+    {
+     "s": 8,
+     "l": 2,
+     "n": 56
+    },
+    {
+     "s": 10,
+     "l": 6,
+     "n": 53
+    },
+    {
+     "s": 16,
+     "l": 4,
+     "n": 53
+    },
+    {
+     "s": 20,
+     "l": 2,
+     "n": 53
+    },
+    {
+     "s": 22,
+     "l": 2,
+     "n": 51
+    },
+    {
+     "s": 24,
+     "l": 2,
+     "n": 56
+    },
+    {
+     "s": 26,
+     "l": 6,
+     "n": 53
+    },
+    {
+     "s": 32,
+     "l": 4,
+     "n": 48
+    },
+    {
+     "s": 36,
+     "l": 2,
+     "n": 48
+    },
+    {
+     "s": 38,
+     "l": 2,
+     "n": 49
+    },
+    {
+     "s": 40,
+     "l": 2,
+     "n": 51
+    },
+    {
+     "s": 42,
+     "l": 6,
+     "n": 51
+    },
+    {
+     "s": 48,
+     "l": 3,
+     "n": 51
+    },
+    {
+     "s": 51,
+     "l": 1,
+     "n": 55
+    },
+    {
+     "s": 52,
+     "l": 2,
+     "n": 55
+    },
+    {
+     "s": 54,
+     "l": 2,
+     "n": 55
+    },
+    {
+     "s": 56,
+     "l": 6,
+     "n": 58
+    },
+    {
+     "s": 64,
+     "l": 4,
+     "n": 56
+    },
+    {
+     "s": 68,
+     "l": 2,
+     "n": 56
+    },
+    {
+     "s": 70,
+     "l": 2,
+     "n": 56
+    },
+    {
+     "s": 72,
+     "l": 2,
+     "n": 56
+    },
+    {
+     "s": 74,
+     "l": 6,
+     "n": 61
+    },
+    {
+     "s": 80,
+     "l": 4,
+     "n": 61
+    },
+    {
+     "s": 84,
+     "l": 2,
+     "n": 61
+    },
+    {
+     "s": 86,
+     "l": 2,
+     "n": 58
+    },
+    {
+     "s": 88,
+     "l": 2,
+     "n": 63
+    },
+    {
+     "s": 90,
+     "l": 6,
+     "n": 60
+    },
+    {
+     "s": 96,
+     "l": 4,
+     "n": 60
+    },
+    {
+     "s": 100,
+     "l": 2,
+     "n": 60
+    },
+    {
+     "s": 102,
+     "l": 2,
+     "n": 65
+    },
+    {
+     "s": 104,
+     "l": 2,
+     "n": 63
+    },
+    {
+     "s": 106,
+     "l": 6,
+     "n": 63
+    },
+    {
+     "s": 112,
+     "l": 3,
+     "n": 63
+    },
+    {
+     "s": 115,
+     "l": 1,
+     "n": 63
+    },
+    {
+     "s": 116,
+     "l": 2,
+     "n": 58
+    },
+    {
+     "s": 118,
+     "l": 2,
+     "n": 63
+    },
+    {
+     "s": 120,
+     "l": 6,
+     "n": 63
+    }
+   ],
+   "theme": {
+    "es": "segunda oportunidad",
+    "en": "second chance"
+   },
+   "lyrics": {
+    "es": [
+     "Las calles brillan cuando vuelves a mirarme",
+     "aunque el mundo diga que no",
+     "Camino descalzo sobre el ruido del día",
+     "Canta conmigo hasta que salga el sol"
+    ],
+    "en": [
+     "I light up the city while it's sleeping",
+     "even if the world says no",
+     "The streets start shining when you look my way",
+     "Everything I am fits in this song"
+    ]
+   },
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (Vocal DNA Studio). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Vocal DNA Studio. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (Vocal DNA Studio). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Vocal DNA Studio. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261130-2",
+   "date": "2026-11-30",
+   "title": {
+    "es": "Reflejo de medianoche",
+    "en": "Midnight City"
+   },
+   "genre": "urbano",
+   "genre_name": {
+    "es": "Urbano latino",
+    "en": "Latin urban"
+   },
+   "sound": "pluck",
+   "bpm": 90,
+   "key": "A",
+   "mode": "minor",
+   "tonic": 57,
+   "bars": 8,
+   "progression": [
+    "i",
+    "iv",
+    "VII",
+    "III"
+   ],
+   "chords": [
+    [
+     45,
+     48,
+     52
+    ],
+    [
+     50,
+     53,
+     57
+    ],
+    [
+     55,
+     59,
+     62
+    ],
+    [
+     48,
+     52,
+     55
+    ]
+   ],
+   "drums": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0
+    ],
+    "hat": [
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0
+    ]
+   },
+   "melody": [
+    {
+     "s": 0,
+     "l": 3,
+     "n": 57
+    },
+    {
+     "s": 3,
+     "l": 1,
+     "n": 60
+    },
+    {
+     "s": 4,
+     "l": 2,
+     "n": 60
+    },
+    {
+     "s": 6,
+     "l": 2,
+     "n": 60
+    },
+    {
+     "s": 8,
+     "l": 6,
+     "n": 60
+    },
+    {
+     "s": 16,
+     "l": 3,
+     "n": 60
+    },
+    {
+     "s": 19,
+     "l": 1,
+     "n": 62
+    },
+    {
+     "s": 20,
+     "l": 2,
+     "n": 62
+    },
+    {
+     "s": 22,
+     "l": 2,
+     "n": 62
+    },
+    {
+     "s": 24,
+     "l": 6,
+     "n": 62
+    },
+    {
+     "s": 32,
+     "l": 3,
+     "n": 62
+    },
+    {
+     "s": 35,
+     "l": 1,
+     "n": 62
+    },
+    {
+     "s": 36,
+     "l": 2,
+     "n": 62
+    },
+    {
+     "s": 38,
+     "l": 2,
+     "n": 64
+    },
+    {
+     "s": 40,
+     "l": 6,
+     "n": 62
+    },
+    {
+     "s": 48,
+     "l": 2,
+     "n": 64
+    },
+    {
+     "s": 51,
+     "l": 3,
+     "n": 60
+    },
+    {
+     "s": 54,
+     "l": 2,
+     "n": 60
+    },
+    {
+     "s": 56,
+     "l": 2,
+     "n": 60
+    },
+    {
+     "s": 60,
+     "l": 4,
+     "n": 60
+    },
+    {
+     "s": 64,
+     "l": 3,
+     "n": 60
+    },
+    {
+     "s": 67,
+     "l": 1,
+     "n": 60
+    },
+    {
+     "s": 68,
+     "l": 2,
+     "n": 60
+    },
+    {
+     "s": 70,
+     "l": 2,
+     "n": 60
+    },
+    {
+     "s": 72,
+     "l": 6,
+     "n": 60
+    },
+    {
+     "s": 80,
+     "l": 3,
+     "n": 60
+    },
+    {
+     "s": 83,
+     "l": 1,
+     "n": 62
+    },
+    {
+     "s": 84,
+     "l": 2,
+     "n": 62
+    },
+    {
+     "s": 86,
+     "l": 2,
+     "n": 62
+    },
+    {
+     "s": 88,
+     "l": 6,
+     "n": 62
+    },
+    {
+     "s": 96,
+     "l": 3,
+     "n": 62
+    },
+    {
+     "s": 99,
+     "l": 1,
+     "n": 57
+    },
+    {
+     "s": 100,
+     "l": 2,
+     "n": 62
+    },
+    {
+     "s": 102,
+     "l": 2,
+     "n": 62
+    },
+    {
+     "s": 104,
+     "l": 6,
+     "n": 62
+    },
+    {
+     "s": 112,
+     "l": 2,
+     "n": 64
+    },
+    {
+     "s": 115,
+     "l": 3,
+     "n": 64
+    },
+    {
+     "s": 118,
+     "l": 2,
+     "n": 64
+    },
+    {
+     "s": 120,
+     "l": 2,
+     "n": 60
+    },
+    {
+     "s": 124,
+     "l": 4,
+     "n": 60
+    }
+   ],
+   "theme": {
+    "es": "volver a casa",
+    "en": "coming home"
+   },
+   "lyrics": {
+    "es": [
+     "Camino descalzo sobre el ruido del día",
+     "y cada paso suena como un tambor",
+     "Enciendo la luz de esta ciudad dormida",
+     "Sube el volumen, que llego yo"
+    ],
+    "en": [
+     "I light up the city while it's sleeping",
+     "and every step is beating like a drum",
+     "I light up the city while it's sleeping",
+     "Sing with me until the sun comes up"
+    ]
+   },
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (Vocal DNA Studio). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Vocal DNA Studio. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (Vocal DNA Studio). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Vocal DNA Studio. Resale or registration by third parties is prohibited."
+   }
+  },
+  {
+   "id": "20261130-1",
+   "date": "2026-11-30",
+   "title": {
+    "es": "Luz en mi voz",
+    "en": "Wild Horizon"
+   },
+   "genre": "balada",
+   "genre_name": {
+    "es": "Balada",
+    "en": "Ballad"
+   },
+   "sound": "keys",
+   "bpm": 70,
+   "key": "F#",
+   "mode": "minor",
+   "tonic": 54,
+   "bars": 8,
+   "progression": [
+    "i",
+    "VI",
+    "III",
+    "VII"
+   ],
+   "chords": [
+    [
+     42,
+     45,
+     49
+    ],
+    [
+     50,
+     54,
+     57
+    ],
+    [
+     45,
+     49,
+     52
+    ],
+    [
+     52,
+     56,
+     59
+    ]
+   ],
+   "drums": {
+    "kick": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "snare": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "hat": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0
+    ]
+   },
+   "melody": [
+    {
+     "s": 0,
+     "l": 3,
+     "n": 57
+    },
+    {
+     "s": 3,
+     "l": 1,
+     "n": 56
+    },
+    {
+     "s": 4,
+     "l": 2,
+     "n": 57
+    },
+    {
+     "s": 6,
+     "l": 2,
+     "n": 56
+    },
+    {
+     "s": 8,
+     "l": 6,
+     "n": 57
+    },
+    {
+     "s": 16,
+     "l": 3,
+     "n": 57
+    },
+    {
+     "s": 19,
+     "l": 1,
+     "n": 56
+    },
+    {
+     "s": 20,
+     "l": 2,
+     "n": 57
+    },
+    {
+     "s": 22,
+     "l": 2,
+     "n": 56
+    },
+    {
+     "s": 24,
+     "l": 6,
+     "n": 57
+    },
+    {
+     "s": 32,
+     "l": 3,
+     "n": 57
+    },
+    {
+     "s": 35,
+     "l": 1,
+     "n": 57
+    },
+    {
+     "s": 36,
+     "l": 2,
+     "n": 57
+    },
+    {
+     "s": 38,
+     "l": 2,
+     "n": 57
+    },
+    {
+     "s": 40,
+     "l": 6,
+     "n": 57
+    },
+    {
+     "s": 48,
+     "l": 4,
+     "n": 56
+    },
+    {
+     "s": 52,
+     "l": 2,
+     "n": 59
+    },
+    {
+     "s": 54,
+     "l": 2,
+     "n": 59
+    },
+    {
+     "s": 56,
+     "l": 2,
+     "n": 59
+    },
+    {
+     "s": 58,
+     "l": 6,
+     "n": 56
+    },
+    {
+     "s": 64,
+     "l": 3,
+     "n": 57
+    },
+    {
+     "s": 67,
+     "l": 1,
+     "n": 52
+    },
+    {
+     "s": 68,
+     "l": 2,
+     "n": 57
+    },
+    {
+     "s": 70,
+     "l": 2,
+     "n": 57
+    },
+    {
+     "s": 72,
+     "l": 6,
+     "n": 61
+    },
+    {
+     "s": 80,
+     "l": 3,
+     "n": 61
+    },
+    {
+     "s": 83,
+     "l": 1,
+     "n": 59
+    },
+    {
+     "s": 84,
+     "l": 2,
+     "n": 59
+    },
+    {
+     "s": 86,
+     "l": 2,
+     "n": 57
+    },
+    {
+     "s": 88,
+     "l": 6,
+     "n": 57
+    },
+    {
+     "s": 96,
+     "l": 3,
+     "n": 57
+    },
+    {
+     "s": 99,
+     "l": 1,
+     "n": 57
+    },
+    {
+     "s": 100,
+     "l": 2,
+     "n": 57
+    },
+    {
+     "s": 102,
+     "l": 2,
+     "n": 62
+    },
+    {
+     "s": 104,
+     "l": 6,
+     "n": 64
+    },
+    {
+     "s": 112,
+     "l": 4,
+     "n": 64
+    },
+    {
+     "s": 116,
+     "l": 2,
+     "n": 59
+    },
+    {
+     "s": 118,
+     "l": 2,
+     "n": 57
+    },
+    {
+     "s": 120,
+     "l": 2,
+     "n": 59
+    },
+    {
+     "s": 122,
+     "l": 6,
+     "n": 59
+    }
+   ],
+   "theme": {
+    "es": "libertad",
+    "en": "freedom"
+   },
+   "lyrics": {
+    "es": [
+     "Guardo tu nombre en el bolsillo del abrigo",
+     "dejando atrás lo que pesaba",
+     "Guardo tu nombre en el bolsillo del abrigo",
+     "Brilla, brilla, no te apagues hoy"
+    ],
+    "en": [
+     "I open the window and the summer rushes in",
+     "with my heart at full volume",
+     "I keep your name inside my coat pocket",
+     "This is my voice, no one can silence it"
+    ]
+   },
+   "license": {
+    "owner": "Community16 LLC",
+    "es": "Base y letra originales propiedad de Community16 LLC (Vocal DNA Studio). Licencia gratuita para usarla en redes sociales (TikTok, Reels, Shorts, etc.) mencionando a Vocal DNA Studio. Prohibida su venta o registro por terceros.",
+    "en": "Original beat and lyrics owned by Community16 LLC (Vocal DNA Studio). Free licence to use it on social media (TikTok, Reels, Shorts, etc.) crediting Vocal DNA Studio. Resale or registration by third parties is prohibited."
+   }
+  },
   {
    "id": "20261129-3",
    "date": "2026-11-29",
