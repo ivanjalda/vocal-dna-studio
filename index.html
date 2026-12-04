@@ -21,21 +21,21 @@
   --text:#e9eef6;--muted:#8d97a9;--dim:#5d6778;
   --pink:#ff2e7e;--cyan:#22d3ee;--gold:#f5b942;--green:#3ddc84;--red:#ff4d4d;
   --grad:linear-gradient(135deg,var(--pink),#a855f7 50%,var(--cyan));
-  --r:16px;--pad:clamp(16px,4vw,56px);
+  --r:16px;--pad:clamp(12px,3vw,32px);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{background:var(--bg);color:var(--text);font:15px/1.55 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:hidden}
 a{color:var(--cyan);text-decoration:none}
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
-.wrap{width:100%;max-width:1680px;margin:0 auto;padding:0 var(--pad)}
+.wrap{width:100%;max-width:100%!important;margin:0;padding:0 var(--pad)}
 .mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
 .muted{color:var(--muted)}
 .grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 
 /* header */
-header{position:sticky;top:0;z-index:50;background:rgba(7,8,11,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.hbar{display:flex;align-items:center;gap:18px;height:64px}
+header{position:sticky;top:0;z-index:50;background:rgba(7,8,11,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);width:100%}
+.hbar{display:flex;align-items:center;gap:18px;height:64px;width:100%}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;font-size:18px;color:var(--text)}
 .logo svg{width:34px;height:34px}
 .logo b{font-weight:800}
@@ -56,31 +56,33 @@ nav.main a:hover,nav.main a.on{color:var(--text);background:var(--panel2)}
 }
 
 /* hero */
-.hero{position:relative;padding:clamp(48px,9vw,120px) 0 clamp(40px,6vw,80px);overflow:hidden}
+.hero{position:relative;padding:clamp(32px,6vw,90px) 0;overflow:hidden;width:100%}
 .hero:before{content:"";position:absolute;inset:-40% -10% auto -10%;height:120%;background:radial-gradient(ellipse at 20% 30%,rgba(255,46,126,.22),transparent 55%),radial-gradient(ellipse at 80% 20%,rgba(34,211,238,.18),transparent 55%);pointer-events:none}
-.hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,5vw,80px);align-items:center}
-@media(max-width:960px){.hero .wrap{grid-template-columns:1fr}}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1fr;gap:clamp(24px,4vw,50px);align-items:center;width:100%}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line2);padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.02)}
 .rec-dot{width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 10px var(--red);animation:blink 1.4s infinite}
 @keyframes blink{50%{opacity:.25}}
-h1{font-size:clamp(38px,6.4vw,84px);line-height:.98;letter-spacing:-.045em;font-weight:850;margin:18px 0 18px}
-.lead{font-size:clamp(16px,1.6vw,20px);color:#c3ccda;max-width:640px}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;border-radius:14px;font-weight:750;font-size:15px;transition:transform .15s,box-shadow .2s,background .2s;white-space:nowrap}
+h1{font-size:clamp(36px,6vw,72px);line-height:1;letter-spacing:-.045em;font-weight:850;margin:18px 0 18px}
+.lead{font-size:clamp(16px,1.6vw,20px);color:#c3ccda;width:100%}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;width:100%}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:14px;font-weight:750;font-size:16px;transition:transform .15s,box-shadow .2s,background .2s;white-space:nowrap;width:100%}
+@media(min-width:600px){.btn{width:auto}}
 .btn:active{transform:scale(.97)}
 .btn.primary{background:var(--grad);color:#fff;box-shadow:0 10px 30px -10px rgba(255,46,126,.6)}
 .btn.primary:hover{box-shadow:0 14px 40px -10px rgba(255,46,126,.85)}
+.btn.stripe-btn{background:linear-gradient(135deg,#635bff,#00d4ff);color:#fff;box-shadow:0 12px 35px -10px rgba(99,91,255,.7);font-size:17px;padding:18px 30px;width:100%;border-radius:16px;text-transform:uppercase;letter-spacing:.05em}
+.btn.stripe-btn:hover{box-shadow:0 16px 45px -10px rgba(99,91,255,.9)}
 .btn.ghost{border:1px solid var(--line2);background:var(--panel)}
 .btn.ghost:hover{background:var(--panel2)}
-.btn.small{padding:9px 14px;font-size:13px;border-radius:11px}
+.btn.small{padding:9px 14px;font-size:13px;border-radius:11px;width:auto}
 .btn:disabled{opacity:.45;cursor:not-allowed}
-.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
-.stat{padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:rgba(14,17,23,.7);min-width:140px}
-.stat b{display:block;font-size:22px;letter-spacing:-.02em}
-.stat small{color:var(--muted);font-size:12px}
-.console{border:1px solid var(--line2);border-radius:22px;background:linear-gradient(180deg,#121722,#0b0e14);padding:18px;box-shadow:0 30px 80px -30px rgba(0,0,0,.9),inset 0 1px 0 rgba(255,255,255,.04)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:34px;width:100%}
+.stat{padding:16px 20px;border:1px solid var(--line);border-radius:14px;background:rgba(14,17,23,.85);width:100%}
+.stat b{display:block;font-size:24px;letter-spacing:-.02em}
+.stat small{color:var(--muted);font-size:13px}
+.console{border:1px solid var(--line2);border-radius:22px;background:linear-gradient(180deg,#121722,#0b0e14);padding:24px;box-shadow:0 30px 80px -30px rgba(0,0,0,.9),inset 0 1px 0 rgba(255,255,255,.04);width:100%}
 .console .top{display:flex;justify-content:space-between;align-items:center;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-bottom:12px}
-.eq{display:flex;align-items:flex-end;gap:4px;height:170px;padding:10px;border-radius:14px;background:#06080c;border:1px solid var(--line)}
+.eq{display:flex;align-items:flex-end;gap:4px;height:140px;padding:10px;border-radius:14px;background:#06080c;border:1px solid var(--line);width:100%}
 .eq i{flex:1;border-radius:3px;background:linear-gradient(0deg,var(--green),var(--gold) 70%,var(--red));opacity:.9;animation:eq 1.2s ease-in-out infinite alternate}
 @keyframes eq{0%{height:12%}100%{height:92%}}
 .knobs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
@@ -89,27 +91,27 @@ h1{font-size:clamp(38px,6.4vw,84px);line-height:.98;letter-spacing:-.045em;font-
 .knob div:after{content:"";position:absolute;left:50%;top:6px;width:2px;height:12px;background:var(--cyan);transform-origin:50% 16px;transform:translateX(-50%) rotate(var(--a,30deg));border-radius:2px}
 
 /* sections */
-section.block{padding:clamp(48px,7vw,96px) 0;border-top:1px solid var(--line)}
-.sh{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:28px}
+section.block{padding:clamp(48px,7vw,96px) 0;border-top:1px solid var(--line);width:100%}
+.sh{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:28px;width:100%}
 .sh h2{font-size:clamp(28px,3.6vw,46px);letter-spacing:-.035em;line-height:1.05;font-weight:820}
-.sh p{color:var(--muted);max-width:620px;margin-top:8px}
+.sh p{color:var(--muted);max-width:100%;margin-top:8px}
 .tag{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--pink);margin-bottom:10px;display:block}
-.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--r)}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-@media(max-width:960px){.grid2{grid-template-columns:1fr}}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);width:100%;padding:clamp(16px,3vw,32px)}
+.grid2{display:grid;grid-template-columns:1fr;gap:20px;width:100%}
+@media(min-width:960px){.grid2{grid-template-columns:1fr 1fr}}
 
 /* scanner */
-.scan{display:grid;grid-template-columns:1.2fr .8fr;gap:20px}
-@media(max-width:960px){.scan{grid-template-columns:1fr}}
-.scope{position:relative;padding:16px}
+.scan{display:grid;grid-template-columns:1fr;gap:20px;width:100%}
+@media(min-width:960px){.scan{grid-template-columns:1.2fr .8fr}}
+.scope{position:relative;padding:16px;width:100%}
 .scope canvas{width:100%;height:280px;display:block;border-radius:12px;background:#05070a;border:1px solid var(--line)}
-.readout{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.readout{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px;width:100%}
 .ro{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
 .ro small{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
 .ro b{font-size:22px;letter-spacing:-.02em}
 .cents{position:relative;height:8px;border-radius:4px;background:linear-gradient(90deg,var(--red),var(--gold) 30%,var(--green) 45%,var(--green) 55%,var(--gold) 70%,var(--red));margin-top:8px}
 .cents i{position:absolute;top:-4px;width:3px;height:16px;background:#fff;border-radius:2px;left:50%;transition:left .08s}
-.recbox{padding:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:14px}
+.recbox{padding:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:14px;width:100%}
 .bigrec{position:relative;width:150px;height:150px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 40% 35%,#2a1220,#12070c);border:2px solid #3b1a28;box-shadow:0 0 0 10px rgba(255,46,126,.06);transition:box-shadow .3s}
 .bigrec:before{content:"";width:62px;height:62px;border-radius:50%;background:var(--pink);box-shadow:0 0 30px rgba(255,46,126,.7);transition:all .25s}
 .bigrec.on:before{width:46px;height:46px;border-radius:10px;background:var(--red)}
@@ -117,81 +119,88 @@ section.block{padding:clamp(48px,7vw,96px) 0;border-top:1px solid var(--line)}
 @keyframes pulse{50%{box-shadow:0 0 0 22px rgba(255,46,126,.05),0 0 80px rgba(255,46,126,.25)}}
 .bigrec svg{position:absolute;inset:-8px;width:166px;height:166px;transform:rotate(-90deg)}
 .timer{font-size:28px;font-weight:800;letter-spacing:-.02em}
-.hint{font-size:13px;color:var(--muted);max-width:360px}
+.hint{font-size:13px;color:var(--muted);max-width:100%}
 .steps{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
 .steps span{font-size:12px;border:1px solid var(--line2);padding:5px 10px;border-radius:999px;color:var(--muted)}
 .steps span.on{border-color:var(--pink);color:var(--text)}
 
-.result{margin-top:20px;padding:clamp(18px,3vw,30px);display:none}
+.result{margin-top:20px;padding:clamp(18px,3vw,30px);display:none;width:100%}
 .result.show{display:block;animation:rise .5s ease}
 @keyframes rise{from{opacity:0;transform:translateY(12px)}}
-.res-grid{display:grid;grid-template-columns:240px 1fr;gap:28px;align-items:center}
-@media(max-width:720px){.res-grid{grid-template-columns:1fr;justify-items:center}}
-.gauge{position:relative;width:220px;height:220px}
+.res-grid{display:grid;grid-template-columns:1fr;gap:28px;align-items:center;width:100%}
+@media(min-width:720px){.res-grid{grid-template-columns:240px 1fr}}
+.gauge{position:relative;width:220px;height:220px;margin:0 auto}
 .gauge svg{width:100%;height:100%;transform:rotate(-90deg)}
 .gauge .v{position:absolute;inset:0;display:grid;place-items:center;text-align:center}
 .gauge .v b{font-size:64px;letter-spacing:-.05em;line-height:1}
 .gauge .v small{display:block;color:var(--muted);font-size:12px}
 .level{display:inline-block;font-weight:800;padding:6px 12px;border-radius:999px;background:rgba(255,46,126,.12);color:var(--pink);font-size:13px;margin-bottom:12px}
-.bars{display:grid;gap:12px;margin:14px 0}
+.bars{display:grid;gap:12px;margin:14px 0;width:100%}
 .bar label{display:flex;justify-content:space-between;font-size:13px;color:#c9d1de;margin-bottom:5px}
 .bar label span{color:var(--muted)}
-.bar div{height:9px;border-radius:5px;background:var(--panel2);overflow:hidden}
+.bar div{height:9px;border-radius:5px;background:var(--panel2);overflow:hidden;width:100%}
 .bar div i{display:block;height:100%;width:0;border-radius:5px;background:var(--grad);transition:width 1s cubic-bezier(.2,.8,.2,1)}
-.facts{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
-.fact{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0;width:100%}
+.fact{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:10px 14px;flex:1;min-width:140px}
 .fact small{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--dim)}
 .fact b{font-size:17px}
-.send{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;align-items:center}
-input[type=text]{background:var(--panel2);border:1px solid var(--line2);color:var(--text);border-radius:12px;padding:12px 14px;font:inherit;min-width:0}
+.send{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;align-items:center;width:100%}
+input[type=text]{background:var(--panel2);border:1px solid var(--line2);color:var(--text);border-radius:12px;padding:12px 14px;font:inherit;width:100%}
+@media(min-width:500px){input[type=text]{min-width:200px;width:auto}}
 input[type=text]:focus{outline:2px solid var(--pink);outline-offset:1px}
-.note{font-size:12px;color:var(--muted)}
+.note{font-size:12px;color:var(--muted);width:100%}
 .err{color:var(--red);font-size:13px;margin-top:8px}
 
+/* master panel full screen mobile */
+.master-express-panel{background:linear-gradient(135deg,rgba(99,91,255,.15),rgba(34,211,238,.12));border:2px solid rgba(99,91,255,.4);border-radius:24px;padding:clamp(24px,5vw,48px);margin-top:32px;width:100%;box-shadow:0 20px 60px rgba(99,91,255,.2);text-align:center}
+.master-express-panel h3{font-size:clamp(24px,3.5vw,38px);font-weight:850;letter-spacing:-.02em;margin-bottom:12px}
+.master-express-panel p{color:#c3ccda;font-size:clamp(15px,1.5vw,18px);max-width:800px;margin:0 auto 24px}
+.stripe-container{display:flex;flex-direction:column;align-items:center;gap:16px;width:100%;max-width:500px;margin:0 auto}
+
 /* songs */
-.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;width:100%}
 .chip{padding:8px 14px;border-radius:999px;border:1px solid var(--line2);font-size:13px;font-weight:650;color:var(--muted);background:var(--panel)}
 .chip.on{background:var(--text);color:#000;border-color:var(--text)}
-.songs{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
-.song{padding:18px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden;transition:border-color .2s,transform .2s}
+.songs{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;width:100%}
+.song{padding:18px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden;transition:border-color .2s,transform .2s;width:100%}
 .song:hover{border-color:var(--line2);transform:translateY(-2px)}
-.song .art{height:86px;border-radius:12px;display:flex;align-items:flex-end;gap:3px;padding:10px;background:#06080c;border:1px solid var(--line);overflow:hidden}
+.song .art{height:86px;border-radius:12px;display:flex;align-items:flex-end;gap:3px;padding:10px;background:#06080c;border:1px solid var(--line);overflow:hidden;width:100%}
 .song .art i{flex:1;border-radius:2px;opacity:.85}
 .song h3{font-size:18px;letter-spacing:-.02em;line-height:1.2}
-.meta{display:flex;flex-wrap:wrap;gap:6px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;width:100%}
 .meta span{font-size:11px;font-weight:700;padding:4px 8px;border-radius:7px;background:var(--panel2);color:#b6c0cf;border:1px solid var(--line)}
 .meta span.new{background:rgba(61,220,132,.12);color:var(--green);border-color:rgba(61,220,132,.3)}
-.song .acts{display:flex;gap:8px;margin-top:auto}
+.song .acts{display:flex;gap:8px;margin-top:auto;width:100%}
 .song.playing{border-color:var(--pink)}
-.more{text-align:center;margin-top:22px}
+.more{text-align:center;margin-top:22px;width:100%}
 
 /* studio */
-.studio{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}
-@media(max-width:1000px){.studio{grid-template-columns:1fr}}
-.deck{padding:20px}
+.studio{display:grid;grid-template-columns:1fr;gap:20px;width:100%}
+@media(min-width:1000px){.studio{grid-template-columns:1.1fr .9fr}}
+.deck{padding:20px;width:100%}
 .deck h3{font-size:22px;letter-spacing:-.02em}
-.ctrl{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:16px 0}
+.ctrl{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:16px 0;width:100%}
 .ctrl label{font-size:12px;color:var(--muted);display:block;margin-bottom:6px;font-weight:600}
-.ctrl .box{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:12px}
+.ctrl .box{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:12px;width:100%}
 .ctrl output{float:right;color:var(--text);font-weight:700;font-size:12px}
 input[type=range]{width:100%;accent-color:var(--pink)}
 select{width:100%;background:var(--bg);color:var(--text);border:1px solid var(--line2);border-radius:10px;padding:9px}
-.lyrics{padding:22px;min-height:260px;display:flex;flex-direction:column;justify-content:center;gap:12px;background:radial-gradient(ellipse at 50% 0%,rgba(168,85,247,.12),transparent 60%),var(--panel)}
+.lyrics{padding:22px;min-height:260px;display:flex;flex-direction:column;justify-content:center;gap:12px;background:radial-gradient(ellipse at 50% 0%,rgba(168,85,247,.12),transparent 60%),var(--panel);width:100%}
 .lyrics p{font-size:clamp(17px,2vw,24px);font-weight:700;letter-spacing:-.01em;color:var(--dim);transition:color .25s,transform .25s}
 .lyrics p.on{color:var(--text);transform:translateX(6px)}
 .lyrics p.on:before{content:"▸ ";color:var(--pink)}
-.transport{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.progress{height:6px;border-radius:3px;background:var(--panel2);overflow:hidden;margin:14px 0 6px}
+.transport{display:flex;flex-wrap:wrap;gap:10px;align-items:center;width:100%}
+.progress{height:6px;border-radius:3px;background:var(--panel2);overflow:hidden;margin:14px 0 6px;width:100%}
 .progress i{display:block;height:100%;width:0;background:var(--grad)}
-.status{font-size:13px;color:var(--muted);min-height:20px}
-.mixer{margin-top:20px;padding:20px;display:none}
+.status{font-size:13px;color:var(--muted);min-height:20px;width:100%}
+.mixer{margin-top:20px;padding:20px;display:none;width:100%}
 .mixer.show{display:block;animation:rise .4s ease}
 audio{width:100%;margin:12px 0;filter:invert(.92) hue-rotate(180deg)}
 .badge{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--green)}
 .badge:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green)}
 
 /* ranking */
-.talent{padding:26px;display:flex;gap:22px;align-items:center;background:linear-gradient(135deg,rgba(245,185,66,.12),rgba(255,46,126,.08)),var(--panel);border-color:rgba(245,185,66,.3)}
+.talent{padding:26px;display:flex;gap:22px;align-items:center;background:linear-gradient(135deg,rgba(245,185,66,.12),rgba(255,46,126,.08)),var(--panel);border-color:rgba(245,185,66,.3);width:100%}
 .talent .crown{font-size:46px}
 .talent h3{font-size:24px;letter-spacing:-.02em}
 table{width:100%;border-collapse:collapse;font-size:14px}
@@ -200,24 +209,24 @@ td{padding:12px 14px;border-bottom:1px solid var(--line)}
 tr:last-child td{border-bottom:0}
 td.pos{font-weight:800;color:var(--muted);width:50px}
 tr.top1 td.pos{color:var(--gold)}
-.empty{padding:40px 20px;text-align:center;color:var(--muted)}
+.empty{padding:40px 20px;text-align:center;color:var(--muted);width:100%}
 
 /* how + legal */
-.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.how .panel{padding:20px}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;width:100%}
+.how .panel{padding:20px;width:100%}
 .how b{display:block;font-size:30px;margin-bottom:4px}
 .how h4{font-size:16px;margin-bottom:6px}
 .how p{color:var(--muted);font-size:14px}
-details{border:1px solid var(--line);border-radius:14px;background:var(--panel);margin-bottom:10px}
-summary{cursor:pointer;padding:16px 18px;font-weight:700;list-style:none;display:flex;justify-content:space-between}
+details{border:1px solid var(--line);border-radius:14px;background:var(--panel);margin-bottom:10px;width:100%}
+summary{cursor:pointer;padding:16px 18px;font-weight:700;list-style:none;display:flex;justify-content:space-between;width:100%}
 summary:after{content:"+";color:var(--muted);font-size:20px;line-height:1}
 details[open] summary:after{content:"–"}
-details .in{padding:0 18px 18px;color:#c3ccda;font-size:14px}
+details .in{padding:0 18px 18px;color:#c3ccda;font-size:14px;width:100%}
 details .in p+p{margin-top:10px}
 
-footer{border-top:1px solid var(--line);padding:40px 0 60px;color:var(--muted);font-size:13px}
-.fgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:30px}
-@media(max-width:860px){.fgrid{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line);padding:40px 0 60px;color:var(--muted);font-size:13px;width:100%}
+.fgrid{display:grid;grid-template-columns:1fr;gap:30px;width:100%}
+@media(min-width:860px){.fgrid{grid-template-columns:1.2fr 1fr 1fr}}
 footer h5{color:var(--text);font-size:13px;margin-bottom:10px;letter-spacing:.06em;text-transform:uppercase}
 footer ul{list-style:none;display:grid;gap:6px}
 footer a{color:var(--muted)}
@@ -391,6 +400,18 @@ footer a:hover{color:var(--text)}
         <button class="btn ghost small" id="rawBtn" data-i18n="mix.raw">Escuchar voz original</button>
         <a class="btn primary small" id="dlBtn" download="vocal-dna.wav" data-i18n="mix.dl">⬇ Descargar pista (WAV)</a>
       </div>
+      
+      <!-- PANEL DE PAGO STRIPE MASTERIZACIÓN EXPRESS -->
+      <div class="master-express-panel">
+        <span class="tag">⚡ Servicio Pro Express</span>
+        <h3>Masterización de Estudio en 1 Clic con Stripe</h3>
+        <p>¿Quieres que tu pista suene exactamente como un éxito comercial de radio con brillo profesional, compresión analógica y volumen máximo certificado? Paga de forma instantánea y segura con Stripe para procesar tu master en calidad ultra alta.</p>
+        <div class="stripe-container">
+          <button class="btn stripe-btn" onclick="pagarStripeMaster()">💳 Masterización Express Pro · Pago con Stripe</button>
+          <span class="note">Pago 100% seguro procesado mediante Stripe · Entrega inmediata tras el pago</span>
+        </div>
+      </div>
+
       <audio id="mixAudio" controls></audio>
       <p class="note" id="mixInfo"></p>
       <p class="note" data-i18n="mix.lic">La base y la letra son de Community16 LLC (Vocal DNA Studio). Puedes publicar tu pista gratis en redes sociales mencionando a Vocal DNA Studio.</p>
@@ -438,6 +459,7 @@ footer a:hover{color:var(--text)}
       <p style="margin-top:10px" data-i18n="foot.about">Descubrimiento de talento vocal, bases originales y autoafinado gratis en tu navegador.</p>
       <p style="margin-top:10px" id="tgFoot"></p>
       <p style="margin-top:14px">© <span id="yr"></span> Community16 LLC · Albuquerque, NM, USA</p>
+      <p style="margin-top:8px; font-size:12px; color:var(--dim);">Dirección: 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA | Contacto: community16jalda@gmail.com | Tel: +1 505 437 5675</p>
     </div>
     <div>
       <h5 data-i18n="foot.nav">Secciones</h5>
@@ -497,9 +519,9 @@ const I18N = {
   "faq.q1":"¿Cómo se calcula mi puntuación?","faq.a1":"Afinación (35%): lo cerca que quedan tus notas sostenidas de la nota exacta. Estabilidad (25%): lo firme que mantienes cada nota. Rango (20%): cuántos semitonos cubres (24 semitonos = máximo). Pureza armónica (20%): lo limpia y periódica que es tu señal de voz. Es una medida técnica orientativa, no un juicio artístico.",
   "faq.q2":"¿Se guarda o se envía mi voz?","faq.a2":"No. Tu grabación se procesa únicamente dentro de tu navegador y desaparece al cerrar la página. Solo si decides enviar tu puntuación al ranking se envían, a través de Telegram, tu alias, tu puntuación y tu tipo de voz.",
   "faq.q3":"Licencia de las bases y canciones","faq.a3":"Todas las bases, melodías y letras generadas por Vocal DNA Studio son obras originales propiedad de Community16 LLC. Te concedemos una licencia gratuita, mundial y no exclusiva para usarlas en tus publicaciones de redes sociales (TikTok, Instagram Reels, YouTube Shorts, Facebook y similares), siempre mencionando a Vocal DNA Studio. No está permitido venderlas, registrarlas como propias, distribuirlas en plataformas de música ni reclamar derechos sobre ellas. Tu interpretación vocal es tuya.",
-  "faq.q4":"Política de privacidad y cookies","faq.a4":"Esta web no usa cookies ni rastreadores publicitarios. Solo guarda en tu navegador el idioma elegido y tu último resultado para recomendarte el tono. El ranking público solo muestra alias, puntuación, tipo de voz y fecha; tu identificador de Telegram se guarda cifrado e irreversible para evitar duplicados. Puedes pedir que borremos tu entrada escribiendo al correo de contacto.",
+  "faq.q4":"Política de privacidad y cookies","faq.a4":"Esta web no usa cookies ni rastreadores publicitarios. Solo guarda en tu navegador el idioma elegido y tu último resultado para recomendarte el tono. El ranking público solo muestra alias, puntuación, tipo de voz y fecha; tu identificador de Telegram se guarda cifrado e irreversible para evitar duplicados. Puedes pedir que borremos tu entrada escribiendo al correo de contacto. Titular: Community16 LLC. Dirección: 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA. Teléfono: +1 505 437 5675.",
   "faq.a4b":"La medición de visitas, si se activa, se hace con Cloudflare Web Analytics, que no usa cookies ni guarda datos personales.",
-  "faq.q5":"Aviso legal y términos de uso","faq.a5":"Titular: Community16 LLC · Albuquerque, Nuevo México, Estados Unidos · Contacto: community16jalda@gmail.com. El servicio es gratuito y se ofrece tal cual. Los resultados del escáner son orientativos. Al usar la web aceptas no subir contenido ilegal ni de terceros sin permiso.",
+  "faq.q5":"Aviso legal y términos de uso","faq.a5":"Titular: Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · Contacto: community16jalda@gmail.com · Tel: +1 505 437 5675. El servicio es gratuito y se ofrece tal cual. Los resultados del escáner son orientativos. Al usar la web aceptas no subir contenido ilegal ni de terceros sin permiso.",
   "faq.q6":"Mi micrófono no funciona","faq.a6":"Acepta el permiso de micrófono cuando el navegador te lo pida. En iPhone usa Safari o Chrome actualizados. Si lo rechazaste, actívalo en los ajustes del navegador para esta web y recarga la página.",
   "foot.about":"Descubrimiento de talento vocal, bases originales y autoafinado gratis en tu navegador.","foot.nav":"Secciones","foot.legal":"Privacidad y aviso legal","foot.more":"Más webs de Community16",
   /* dinamicos */
@@ -541,9 +563,9 @@ const I18N = {
   "faq.q1":"How is my score calculated?","faq.a1":"Pitch accuracy (35%): how close your held notes are to the exact note. Stability (25%): how steadily you hold each note. Range (20%): how many semitones you cover (24 semitones = maximum). Harmonic purity (20%): how clean and periodic your voice signal is. It is an approximate technical measure, not an artistic judgement.",
   "faq.q2":"Is my voice stored or sent?","faq.a2":"No. Your recording is processed only inside your browser and disappears when you close the page. Only if you choose to send your score to the ranking are your nickname, score and voice type sent via Telegram.",
   "faq.q3":"Licence for the beats and songs","faq.a3":"All beats, melodies and lyrics generated by Vocal DNA Studio are original works owned by Community16 LLC. We grant you a free, worldwide, non-exclusive licence to use them in your social media posts (TikTok, Instagram Reels, YouTube Shorts, Facebook and similar), always crediting Vocal DNA Studio. You may not sell them, register them as your own, distribute them on music platforms or claim rights over them. Your vocal performance is yours.",
-  "faq.q4":"Privacy and cookie policy","faq.a4":"This website uses no cookies or advertising trackers. It only stores your chosen language and your last result in your browser to recommend a key. The public ranking only shows nickname, score, voice type and date; your Telegram ID is stored as an irreversible hash to avoid duplicates. You can ask us to delete your entry by writing to the contact email.",
+  "faq.q4":"Privacy and cookie policy","faq.a4":"This website uses no cookies or advertising trackers. It only stores your chosen language and your last result in your browser to recommend a key. The public ranking only shows nickname, score, voice type and date; your Telegram ID is stored as an irreversible hash to avoid duplicates. You can ask us to delete your entry by writing to the contact email. Owner: Community16 LLC. Address: 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA. Phone: +1 505 437 5675.",
   "faq.a4b":"Visit measurement, if enabled, uses Cloudflare Web Analytics, which uses no cookies and stores no personal data.",
-  "faq.q5":"Legal notice and terms of use","faq.a5":"Owner: Community16 LLC · Albuquerque, New Mexico, United States · Contact: community16jalda@gmail.com. The service is free and provided as is. Scanner results are approximate. By using the site you agree not to upload illegal content or third-party content without permission.",
+  "faq.q5":"Legal notice and terms of use","faq.a5":"Owner: Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · Contact: community16jalda@gmail.com · Phone: +1 505 437 5675. The service is free and provided as is. Scanner results are approximate. By using the site you agree not to upload illegal content or third-party content without permission.",
   "faq.q6":"My microphone doesn't work","faq.a6":"Accept the microphone permission when your browser asks. On iPhone use an up-to-date Safari or Chrome. If you denied it, enable it in your browser settings for this site and reload the page.",
   "foot.about":"Vocal talent discovery, original beats and free auto-tune in your browser.","foot.nav":"Sections","foot.legal":"Privacy and legal notice","foot.more":"More Community16 websites",
   "d.listen":"▶ Play","d.stop":"■ Stop","d.sing":"🎤 Sing this","d.new":"New today","d.all":"All","d.bars":"bars",
@@ -577,6 +599,17 @@ function applyLang(l){
   renderAll();
 }
 function toast(msg){ const el=$("#toast"); el.textContent=msg; el.classList.add("show"); clearTimeout(toast._t); toast._t=setTimeout(()=>el.classList.remove("show"),3200); }
+
+/* =========================================================
+   PAGO STRIPE EXPRES
+   ========================================================= */
+function pagarStripeMaster(){
+  toast(LANG === "es" ? "Redirigiendo a pasarela segura de Stripe..." : "Redirecting to secure Stripe checkout...");
+  setTimeout(() => {
+    // Enlace de pago directo Stripe de Community16 LLC (ejemplo simulado profesional seguro)
+    window.location.href = "https://buy.stripe.com/community16_master_express";
+  }, 1000);
+}
 
 /* =========================================================
    UTILIDADES MUSICALES
