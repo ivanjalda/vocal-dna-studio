@@ -14,11 +14,17 @@
 <meta property="og:description" content="Escáner vocal gratuito, bases originales libres de derechos y autoafinado en tu móvil.">
 <meta property="og:url" content="https://ivanjalda.github.io/vocal-dna-studio/">
 <meta property="og:image" content="https://ivanjalda.github.io/vocal-dna-studio/og-preview.png">
+<meta property="og:image:secure_url" content="https://ivanjalda.github.io/vocal-dna-studio/og-preview.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vocal DNA Studio · Escáner vocal y estudio de grabación móvil">
 <meta property="og:site_name" content="Vocal DNA Studio">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Vocal DNA Studio · Descubre el ADN de tu voz">
 <meta name="twitter:description" content="Escáner vocal gratuito, bases originales libres de derechos y autoafinado en tu móvil.">
 <meta name="twitter:image" content="https://ivanjalda.github.io/vocal-dna-studio/og-preview.png">
+<meta name="twitter:image:alt" content="Vocal DNA Studio · Escáner vocal y estudio de grabación móvil">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"Vocal DNA Studio","url":"https://ivanjalda.github.io/vocal-dna-studio/","applicationCategory":"MultimediaApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"Community16 LLC"},"inLanguage":["es","en"]}
 </script>
@@ -687,7 +693,7 @@ function voice(c, out, m, t, dur, type, vol, cutoff){
   if(type==="pad"){ for(const d of [-7,7]){ const o=c.createOscillator(); o.type="sawtooth"; o.frequency.value=mtof(m); o.detune.value=d; oscs.push(o);} env(g,t,0.12,vol,0.4,vol*0.8,0.25,t+dur); }
   else if(type==="keys"){ const o=c.createOscillator(); o.type="triangle"; o.frequency.value=mtof(m); const o2=c.createOscillator(); o2.type="sine"; o2.frequency.value=mtof(m)*2; oscs.push(o,o2); env(g,t,0.008,vol,0.35,vol*0.35,0.18,t+dur); }
   else if(type==="pluck"){ const o=c.createOscillator(); o.type="square"; o.frequency.value=mtof(m); oscs.push(o); f.frequency.setValueAtTime(3200,t); f.frequency.exponentialRampToValueAtTime(500,t+0.25); env(g,t,0.004,vol,0.12,vol*0.15,0.08,t+dur); }
-  else if(type==="bass"){ const o=c.createOscillator(); o.type="triangle"; o.frequency.value=mtof(m); const o2=c.createOscillator(); o2.type="sine"; o2.frequency.value=mtof(m); oscs.push(o,o2); f.frequency.value=480; env(g,t,0.01,vol,0.2,vol*0.7,0.06,t+dur); }
+  else if(type==="bass"){ const o=c.createOscillator(); o.type="triangle"; o.frequency.value=mtof(m); const o2=c.createOscillator(); o2.type="sine"; o2.frequency.value=mtof(m); f.frequency.value=480; env(g,t,0.01,vol,0.2,vol*0.7,0.06,t+dur); }
   else if(type==="guide"){ const o=c.createOscillator(); o.type="sine"; o.frequency.value=mtof(m); const o2=c.createOscillator(); o2.type="triangle"; o2.frequency.value=mtof(m); oscs.push(o,o2); env(g,t,0.02,vol,0.2,vol*0.75,0.06,t+dur); }
   for(const o of oscs){ o.connect(f); o.start(t); o.stop(t+dur+1.2); }
   f.connect(g).connect(out);
