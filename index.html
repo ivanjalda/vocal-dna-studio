@@ -383,9 +383,9 @@ footer a:hover{color:var(--text)}
         <h3 id="stTitle" style="margin-top:8px">—</h3>
         <div class="meta" id="stMeta" style="margin-top:8px"></div>
         <div class="ctrl">
-          <div class="box"><label><span data-i18n="studio.song">Canción</span></label><select id="stSelect"></select></div>
-          <div class="box"><label><span data-i18n="studio.key">Tono para tu voz</span> <output id="trOut">0</output></label><input type="range" id="transpose" min="-7" max="7" value="0"></div>
-          <div class="box"><label><span data-i18n="studio.len">Duración</span></label><select id="loops"><option value="1" data-i18n="studio.short">Corta (8 compases)</option><option value="2" selected data-i18n="studio.long">Completa (16 compases)</option></select></div>
+          <div class="box"><label for="stSelect"><span data-i18n="studio.song">Canción</span></label><select id="stSelect" aria-label="Seleccionar canción / Select song"></select></div>
+          <div class="box"><label for="transpose"><span data-i18n="studio.key">Tono para tu voz</span> <output id="trOut">0</output></label><input type="range" id="transpose" min="-7" max="7" value="0" aria-label="Tono para tu voz / Key for your voice"></div>
+          <div class="box"><label for="loops"><span data-i18n="studio.len">Duración</span></label><select id="loops" aria-label="Duración / Length"><option value="1" data-i18n="studio.short">Corta (8 compases)</option><option value="2" selected data-i18n="studio.long">Completa (16 compases)</option></select></div>
           <div class="box"><label><input type="checkbox" id="guide" checked> <span data-i18n="studio.guide">Melodía guía</span></label><label style="margin-top:8px"><input type="checkbox" id="phones" checked> <span data-i18n="studio.phones">Uso auriculares</span></label></div>
         </div>
         <div class="transport">
@@ -401,12 +401,12 @@ footer a:hover{color:var(--text)}
     <div class="panel mixer" id="mixer">
       <div class="sh" style="margin-bottom:10px"><div><span class="tag" data-i18n="mix.tag">Mezcla automática</span><h2 style="font-size:28px" data-i18n="mix.title">Tu pista está lista</h2></div></div>
       <div class="ctrl">
-        <div class="box"><label><span data-i18n="mix.tune">Autoafinado</span> <output id="o_tune">75%</output></label><input type="range" id="k_tune" min="0" max="100" value="75"></div>
-        <div class="box"><label><span data-i18n="mix.speed">Naturalidad</span> <output id="o_speed">50%</output></label><input type="range" id="k_speed" min="0" max="100" value="50"></div>
-        <div class="box"><label><span data-i18n="mix.reverb">Reverberación</span> <output id="o_rev">30%</output></label><input type="range" id="k_rev" min="0" max="100" value="30"></div>
-        <div class="box"><label><span data-i18n="mix.voice">Volumen voz</span> <output id="o_voice">100%</output></label><input type="range" id="k_voice" min="20" max="160" value="100"></div>
-        <div class="box"><label><span data-i18n="mix.beat">Volumen base</span> <output id="o_beat">70%</output></label><input type="range" id="k_beat" min="0" max="140" value="70"></div>
-        <div class="box"><label><span data-i18n="mix.sync">Ajuste de sincronía</span> <output id="o_sync">0 ms</output></label><input type="range" id="k_sync" min="-250" max="250" step="5" value="0"></div>
+        <div class="box"><label for="k_tune"><span data-i18n="mix.tune">Autoafinado</span> <output id="o_tune">75%</output></label><input type="range" id="k_tune" min="0" max="100" value="75" aria-label="Autoafinado / Auto-tune"></div>
+        <div class="box"><label for="k_speed"><span data-i18n="mix.speed">Naturalidad</span> <output id="o_speed">50%</output></label><input type="range" id="k_speed" min="0" max="100" value="50" aria-label="Naturalidad / Naturalness"></div>
+        <div class="box"><label for="k_rev"><span data-i18n="mix.reverb">Reverberación</span> <output id="o_rev">30%</output></label><input type="range" id="k_rev" min="0" max="100" value="30" aria-label="Reverberación / Reverb"></div>
+        <div class="box"><label for="k_voice"><span data-i18n="mix.voice">Volumen voz</span> <output id="o_voice">100%</output></label><input type="range" id="k_voice" min="20" max="160" value="100" aria-label="Volumen voz / Voice volume"></div>
+        <div class="box"><label for="k_beat"><span data-i18n="mix.beat">Volumen base</span> <output id="o_beat">70%</output></label><input type="range" id="k_beat" min="0" max="140" value="70" aria-label="Volumen base / Beat volume"></div>
+        <div class="box"><label for="k_sync"><span data-i18n="mix.sync">Ajuste de sincronía</span> <output id="o_sync">0 ms</output></label><input type="range" id="k_sync" min="-250" max="250" step="5" value="0" aria-label="Ajuste de sincronía / Sync adjust"></div>
       </div>
       <div class="transport">
         <button class="btn ghost small" id="remixBtn" data-i18n="mix.apply">Aplicar cambios</button>
@@ -524,7 +524,7 @@ const I18N = {
   "studio.tag":"Módulo 3 · Autoafinado y mezcla","studio.title":"Tu estudio de grabación","studio.sub":"Canta encima de la base. Al terminar, afinamos tu voz a la escala de la canción, la ecualizamos, le damos reverberación de estudio y la sincronizamos con el ritmo. Descárgala lista para publicar.",
   "studio.ready":"Listo","studio.song":"Canción","studio.key":"Tono para tu voz","studio.len":"Duración","studio.short":"Corta (8 compases)","studio.long":"Completa (16 compases)","studio.guide":"Melodía guía","studio.phones":"Uso auriculares",
   "studio.listen":"▶ Escuchar base","studio.rec":"● Grabar mi voz","studio.tip":"Consejo: usa auriculares para que la base no se cuele en tu grabación.","studio.nolyrics":"Elige una canción para ver la letra.",
-  "mix.tag":"Mezcla automática","mix.title":"Tu pista está lista","mix.tune":"Autoafinado","mix.speed":"Naturalidad","mix.reverb":"Reverberación","mix.voice":"Volumen voz","mix.beat":"Volumen base","mix.sync":"Ajuste de sincronía",
+  "mix.tag":"Mezcle automática","mix.title":"Tu pista está lista","mix.tune":"Autoafinado","mix.speed":"Naturalidad","mix.reverb":"Reverberación","mix.voice":"Volumen voz","mix.beat":"Volumen base","mix.sync":"Ajuste de sincronía",
   "mix.apply":"Aplicar cambios","mix.raw":"Escuchar voz original","mix.dl":"⬇ Descargar pista (WAV)","mix.lic":"La base y la letra son de Community16 LLC (Vocal DNA Studio). Puedes publicar tu pista gratis en redes sociales mencionando a Vocal DNA Studio.",
   "rank.tag":"Módulo 4 · Talentos descubiertos","rank.title":"Ranking de voces","rank.sub":"Se actualiza solo cada día. La mejor puntuación de las últimas 24 horas es el Talento Vocal del Día y se anuncia en nuestro canal de Telegram.",
   "rank.alias":"Alias","rank.voice":"Voz","rank.score":"Puntuación","rank.date":"Fecha",
