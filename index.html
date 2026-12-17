@@ -168,6 +168,10 @@ input[type=text]:focus{outline:2px solid var(--pink);outline-offset:1px}
 .master-express-panel{background:linear-gradient(135deg,rgba(99,91,255,.15),rgba(34,211,238,.12));border:2px solid rgba(99,91,255,.4);border-radius:24px;padding:clamp(24px,5vw,48px);margin-top:32px;width:100%;box-shadow:0 20px 60px rgba(99,91,255,.2);text-align:center}
 .master-express-panel h3{font-size:clamp(24px,3.5vw,38px);font-weight:850;letter-spacing:-.02em;margin-bottom:12px}
 .master-express-panel p{color:#c3ccda;font-size:clamp(15px,1.5vw,18px);max-width:800px;margin:0 auto 24px}
+.pro-features { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: 20px auto 26px; width: 100%; text-align: left; }
+.pro-feature { background: rgba(14, 17, 23, 0.7); border: 1px solid rgba(99, 91, 255, 0.3); border-radius: 14px; padding: 14px 16px; }
+.pro-feature b { display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--text); margin-bottom: 4px; }
+.pro-feature p { font-size: 12px; color: var(--muted); margin: 0; line-height: 1.4; }
 .stripe-container{display:flex;flex-direction:column;align-items:center;gap:16px;width:100%;max-width:500px;margin:0 auto}
 
 /* songs */
@@ -419,6 +423,7 @@ footer a:hover{color:var(--text)}
         <span class="tag">⚡ Servicio Pro Express</span>
         <h3>Masterización de Estudio en 1 Clic con Stripe</h3>
         <p>¿Quieres que tu pista suene exactamente como un éxito comercial de radio con brillo profesional, compresión analógica y volumen máximo certificado? Paga de forma instantánea y segura con Stripe para procesar tu master en calidad ultra alta.</p>
+        <div class="pro-features"><div class="pro-feature"><b>✨ Calidez y Brillo Vocal</b><p>Procesamiento armónico analógico y reducción de resonancias para destacar en altavoces de móvil y auriculares.</p></div><div class="pro-feature"><b>📈 Volumen Comercial (-14 LUFS)</b><p>Nivel de sonoridad estandarizado para sonar fuerte, claro y sin distorsión en TikTok, Reels, Shorts y Spotify.</p></div><div class="pro-feature"><b>⚡ Descarga WAV 24-bit</b><p>Audio sin pérdidas en máxima fidelidad con entrega instantánea garantizada por Community16 LLC.</p></div></div>
         <div class="stripe-container">
           <button class="btn stripe-btn" onclick="pagarStripeMaster()">💳 Masterización Express Pro · Pago con Stripe</button>
           <span class="note">Pago 100% seguro procesado mediante Stripe · Entrega inmediata tras el pago</span>
@@ -694,7 +699,7 @@ function voice(c, out, m, t, dur, type, vol, cutoff){
   else if(type==="keys"){ const o=c.createOscillator(); o.type="triangle"; o.frequency.value=mtof(m); const o2=c.createOscillator(); o2.type="sine"; o2.frequency.value=mtof(m)*2; oscs.push(o,o2); env(g,t,0.008,vol,0.35,vol*0.35,0.18,t+dur); }
   else if(type==="pluck"){ const o=c.createOscillator(); o.type="square"; o.frequency.value=mtof(m); oscs.push(o); f.frequency.setValueAtTime(3200,t); f.frequency.exponentialRampToValueAtTime(500,t+0.25); env(g,t,0.004,vol,0.12,vol*0.15,0.08,t+dur); }
   else if(type==="bass"){ const o=c.createOscillator(); o.type="triangle"; o.frequency.value=mtof(m); const o2=c.createOscillator(); o2.type="sine"; o2.frequency.value=mtof(m); f.frequency.value=480; env(g,t,0.01,vol,0.2,vol*0.7,0.06,t+dur); }
-  else if(type==="guide"){ const o=c.createOscillator(); o.type="sine"; o.frequency.value=mtof(m); const o2=c.createOscillator(); o2.type="triangle"; o2.frequency.value=mtof(m); oscs.push(o,o2); env(g,t,0.02,vol,0.2,vol*0.75,0.06,t+dur); }
+  else if(type==="guide"){ const o=c.createOscillator(); o.type="sine"; o.frequency.value=mtof(m); const o2=c.createOscillator(); o2.type="triangle"; o2.frequency.value=mtof(m); env(g,t,0.02,vol,0.2,vol*0.75,0.06,t+dur); }
   for(const o of oscs){ o.connect(f); o.start(t); o.stop(t+dur+1.2); }
   f.connect(g).connect(out);
 }
